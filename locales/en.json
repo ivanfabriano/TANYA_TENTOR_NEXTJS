@@ -1,0 +1,248 @@
+{
+  "nav": {
+    "home": "Home",
+    "features": "Features",
+    "courses": "Courses",
+    "testimonials": "Testimonials",
+    "pricing": "Pricing",
+    "faq": "FAQ",
+    "contact": "Contact Us"
+  },
+  "hero": {
+    "badge": "🎓 #1 Online Learning Platform in Indonesia",
+    "title": "Learning Made Easy with",
+    "titleHighlight": "Tanya Tentor",
+    "description": "Get direct guidance from experienced tutors. Achieve your academic dreams with interactive and fun learning methods.",
+    "cta": "Start Learning Now",
+    "ctaSecondary": "View Courses",
+    "stats": {
+      "students": "10,000+",
+      "studentsLabel": "Active Students",
+      "courses": "50+",
+      "coursesLabel": "Subjects",
+      "rating": "4.9",
+      "ratingLabel": "User Rating"
+    }
+  },
+  "features": {
+    "title": "Why Choose",
+    "titleHighlight": "Tanya Tentor?",
+    "description": "We provide the best learning experience with various excellent features",
+    "items": [
+      {
+        "icon": "👨‍🏫",
+        "title": "Experienced Tutors",
+        "description": "Our tutors are top graduates from renowned universities with excellent teaching experience"
+      },
+      {
+        "icon": "📚",
+        "title": "Complete Materials",
+        "description": "Access thousands of learning materials from elementary to high school, including UTBK and Olympiad preparation"
+      },
+      {
+        "icon": "💬",
+        "title": "24/7 Consultation",
+        "description": "Ask homework questions or consult anytime. Our tutors are ready to help 24 hours a day, 7 days a week"
+      },
+      {
+        "icon": "🎯",
+        "title": "Personal Learning",
+        "description": "Curriculum tailored to each student's needs and learning pace"
+      },
+      {
+        "icon": "📊",
+        "title": "Progress Reports",
+        "description": "Monitor learning progress with detailed reports and performance analysis"
+      },
+      {
+        "icon": "🏆",
+        "title": "Grade Improvement Guarantee",
+        "description": "We guarantee your academic grades will improve or 100% money back"
+      }
+    ]
+  },
+  "courses": {
+    "title": "Popular",
+    "titleHighlight": "Courses",
+    "description": "Choose the course that suits your needs",
+    "viewAll": "View All Courses",
+    "items": [
+      {
+        "title": "High School Mathematics",
+        "description": "Master mathematics from basic to advanced with easy-to-understand methods",
+        "level": "High School",
+        "duration": "36 Sessions",
+        "students": "2,500+"
+      },
+      {
+        "title": "High School Physics",
+        "description": "Understand physics concepts with virtual experiments and interactive explanations",
+        "level": "High School",
+        "duration": "32 Sessions",
+        "students": "1,800+"
+      },
+      {
+        "title": "English Language",
+        "description": "Improve your speaking, writing, and grammar skills with native speakers",
+        "level": "All Levels",
+        "duration": "24 Sessions",
+        "students": "3,200+"
+      },
+      {
+        "title": "UTBK Preparation",
+        "description": "Intensive UTBK preparation program with regular tryouts and problem discussions",
+        "level": "12th Grade",
+        "duration": "48 Sessions",
+        "students": "1,500+"
+      }
+    ]
+  },
+  "testimonials": {
+    "title": "What They Say About",
+    "titleHighlight": "Tanya Tentor",
+    "description": "Hear the experiences of students who have benefited from learning with us",
+    "items": [
+      {
+        "name": "Rina Andriani",
+        "role": "High School Student, Jakarta",
+        "content": "My math score increased from 65 to 90 in 3 months! The tutors here are very patient and their teaching methods are easy to understand.",
+        "avatar": "RA"
+      },
+      {
+        "name": "Budi Santoso",
+        "role": "Junior High Student, Surabaya",
+        "content": "I was initially afraid of physics, now it's my favorite subject. Thank you Tanya Tentor!",
+        "avatar": "BS"
+      },
+      {
+        "name": "Maya Putri",
+        "role": "High School Student, Bandung",
+        "content": "Thanks to Tanya Tentor, I got accepted into my dream university! The UTBK program is comprehensive and the tutors are very supportive.",
+        "avatar": "MP"
+      },
+      {
+        "name": "Ahmad Fauzi",
+        "role": "Parent",
+        "content": "As a parent, I am very satisfied with my child's progress. The detailed progress reports are very helpful.",
+        "avatar": "AF"
+      }
+    ]
+  },
+  "pricing": {
+    "title": "Choose Your",
+    "titleHighlight": "Plan",
+    "description": "The best investment for your educational future",
+    "monthly": "Monthly",
+    "yearly": "Yearly",
+    "save": "Save 20%",
+    "popular": "Most Popular",
+    "cta": "Choose Plan",
+    "items": [
+      {
+        "name": "Starter",
+        "price": "199,000",
+        "priceYearly": "159,000",
+        "period": "/month",
+        "description": "Perfect to start learning",
+        "features": [
+          "Access to 3 subjects",
+          "5 Q&A sessions/month",
+          "Basic learning materials",
+          "Student discussion group"
+        ]
+      },
+      {
+        "name": "Pro",
+        "price": "399,000",
+        "priceYearly": "319,000",
+        "period": "/month",
+        "description": "For maximum results",
+        "features": [
+          "Access to all subjects",
+          "Unlimited Q&A",
+          "HD learning videos",
+          "1x private session/month",
+          "Monthly tryout",
+          "Progress report"
+        ],
+        "popular": true
+      },
+      {
+        "name": "Premium",
+        "price": "699,000",
+        "priceYearly": "559,000",
+        "period": "/month",
+        "description": "The most complete learning experience",
+        "features": [
+          "All Pro features",
+          "4x private sessions/month",
+          "Dedicated personal tutor",
+          "Career & university consultation",
+          "Grade improvement guarantee",
+          "Priority 24/7 support"
+        ]
+      }
+    ]
+  },
+  "faq": {
+    "title": "Frequently Asked",
+    "titleHighlight": "Questions",
+    "description": "Find answers to commonly asked questions",
+    "items": [
+      {
+        "question": "How do I register at Tanya Tentor?",
+        "answer": "Registration is very easy! Click the 'Start Learning Now' button, fill out the registration form, choose the right package, and make payment. Your account will be activated immediately!"
+      },
+      {
+        "question": "Can I try it for free first?",
+        "answer": "Yes! We provide a free 7-day trial for all new users. You can try all features without entering payment information."
+      },
+      {
+        "question": "What subjects are available?",
+        "answer": "We provide more than 50 subjects from elementary to high school, including Mathematics, Physics, Chemistry, Biology, English, Indonesian, and special programs for UTBK and Olympiad."
+      },
+      {
+        "question": "What are the qualifications of tutors at Tanya Tentor?",
+        "answer": "All our tutors are graduates from top Indonesian universities such as UI, ITB, UGM, and IPB. They have passed a rigorous selection process and special teaching training."
+      },
+      {
+        "question": "Is there a money-back guarantee?",
+        "answer": "Yes! We provide a grade improvement guarantee. If academic grades do not improve after 3 months of Pro or Premium subscription, we will refund 100% of the subscription fee."
+      },
+      {
+        "question": "Can I study anytime?",
+        "answer": "Of course! Our platform is available 24/7. You can study anytime and anywhere. For live sessions with tutors, schedules can be adjusted to your availability."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Ready to Achieve Excellence?",
+    "description": "Join thousands of students who have succeeded with Tanya Tentor. Start your learning journey now!",
+    "button": "Register Free Now",
+    "note": "7 days free trial • No credit card required"
+  },
+  "footer": {
+    "description": "A trusted online tutoring platform in Indonesia. Helping students achieve their best academic achievement.",
+    "quickLinks": "Quick Links",
+    "support": "Support",
+    "contact": "Contact",
+    "links": {
+      "about": "About Us",
+      "careers": "Careers",
+      "blog": "Blog",
+      "press": "Press Kit"
+    },
+    "supportLinks": {
+      "help": "Help Center",
+      "terms": "Terms & Conditions",
+      "privacy": "Privacy Policy",
+      "refund": "Refund Policy"
+    },
+    "contactInfo": {
+      "email": "hello@tanyatentor.id",
+      "phone": "+62 812-3456-7890",
+      "address": "Jakarta, Indonesia"
+    },
+    "copyright": "© 2024 Tanya Tentor. All rights reserved."
+  }
+}

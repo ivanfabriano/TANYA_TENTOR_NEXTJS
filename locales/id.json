@@ -1,0 +1,248 @@
+{
+  "nav": {
+    "home": "Beranda",
+    "features": "Fitur",
+    "courses": "Kursus",
+    "testimonials": "Testimoni",
+    "pricing": "Harga",
+    "faq": "FAQ",
+    "contact": "Hubungi Kami"
+  },
+  "hero": {
+    "badge": "🎓 Platform Belajar Online #1 di Indonesia",
+    "title": "Belajar Jadi Lebih Mudah dengan",
+    "titleHighlight": "Tanya Tentor",
+    "description": "Dapatkan bimbingan langsung dari tentor berpengalaman. Raih prestasi akademik impianmu dengan metode pembelajaran yang interaktif dan menyenangkan.",
+    "cta": "Mulai Belajar Sekarang",
+    "ctaSecondary": "Lihat Kursus",
+    "stats": {
+      "students": "10,000+",
+      "studentsLabel": "Siswa Aktif",
+      "courses": "50+",
+      "coursesLabel": "Mata Pelajaran",
+      "rating": "4.9",
+      "ratingLabel": "Rating Pengguna"
+    }
+  },
+  "features": {
+    "title": "Mengapa Memilih",
+    "titleHighlight": "Tanya Tentor?",
+    "description": "Kami menyediakan pengalaman belajar terbaik dengan berbagai fitur unggulan",
+    "items": [
+      {
+        "icon": "👨‍🏫",
+        "title": "Tentor Berpengalaman",
+        "description": "Tentor kami adalah lulusan terbaik dari universitas ternama dengan pengalaman mengajar yang mumpuni"
+      },
+      {
+        "icon": "📚",
+        "title": "Materi Lengkap",
+        "description": "Akses ribuan materi pembelajaran dari SD hingga SMA, termasuk persiapan UTBK dan Olimpiade"
+      },
+      {
+        "icon": "💬",
+        "title": "Konsultasi 24/7",
+        "description": "Tanya PR atau konsultasi kapan saja. Tentor kami siap membantu 24 jam sehari, 7 hari seminggu"
+      },
+      {
+        "icon": "🎯",
+        "title": "Pembelajaran Personal",
+        "description": "Kurikulum disesuaikan dengan kebutuhan dan kecepatan belajar setiap siswa"
+      },
+      {
+        "icon": "📊",
+        "title": "Laporan Kemajuan",
+        "description": "Pantau perkembangan belajar dengan laporan detail dan analisis performa"
+      },
+      {
+        "icon": "🏆",
+        "title": "Garansi Nilai Naik",
+        "description": "Kami jamin nilai akademik kamu akan meningkat atau uang kembali 100%"
+      }
+    ]
+  },
+  "courses": {
+    "title": "Kursus",
+    "titleHighlight": "Populer",
+    "description": "Pilih kursus yang sesuai dengan kebutuhanmu",
+    "viewAll": "Lihat Semua Kursus",
+    "items": [
+      {
+        "title": "Matematika SMA",
+        "description": "Kuasai matematika dari dasar hingga lanjutan dengan metode yang mudah dipahami",
+        "level": "SMA",
+        "duration": "36 Pertemuan",
+        "students": "2,500+"
+      },
+      {
+        "title": "Fisika SMA",
+        "description": "Pahami konsep fisika dengan eksperimen virtual dan penjelasan interaktif",
+        "level": "SMA",
+        "duration": "32 Pertemuan",
+        "students": "1,800+"
+      },
+      {
+        "title": "Bahasa Inggris",
+        "description": "Tingkatkan kemampuan speaking, writing, dan grammar dengan native speaker",
+        "level": "Semua Level",
+        "duration": "24 Pertemuan",
+        "students": "3,200+"
+      },
+      {
+        "title": "Persiapan UTBK",
+        "description": "Program intensif persiapan UTBK dengan tryout berkala dan pembahasan soal",
+        "level": "SMA Kelas 12",
+        "duration": "48 Pertemuan",
+        "students": "1,500+"
+      }
+    ]
+  },
+  "testimonials": {
+    "title": "Kata Mereka Tentang",
+    "titleHighlight": "Tanya Tentor",
+    "description": "Dengarkan pengalaman siswa yang telah merasakan manfaat belajar bersama kami",
+    "items": [
+      {
+        "name": "Rina Andriani",
+        "role": "Siswa SMA, Jakarta",
+        "content": "Nilai matematika saya naik dari 65 menjadi 90 dalam 3 bulan! Tentor di sini sabar banget dan cara ngajarnya gampang dipahami.",
+        "avatar": "RA"
+      },
+      {
+        "name": "Budi Santoso",
+        "role": "Siswa SMP, Surabaya",
+        "content": "Awalnya takut sama fisika, sekarang malah jadi pelajaran favorit. Terima kasih Tanya Tentor!",
+        "avatar": "BS"
+      },
+      {
+        "name": "Maya Putri",
+        "role": "Siswa SMA, Bandung",
+        "content": "Berkat Tanya Tentor, aku diterima di PTN impian! Program UTBK-nya lengkap dan tentornya supportive banget.",
+        "avatar": "MP"
+      },
+      {
+        "name": "Ahmad Fauzi",
+        "role": "Orang Tua Siswa",
+        "content": "Sebagai orang tua, saya sangat puas dengan perkembangan anak saya. Laporan kemajuan yang detail sangat membantu.",
+        "avatar": "AF"
+      }
+    ]
+  },
+  "pricing": {
+    "title": "Pilih Paket",
+    "titleHighlight": "Belajarmu",
+    "description": "Investasi terbaik untuk masa depan pendidikan",
+    "monthly": "Bulanan",
+    "yearly": "Tahunan",
+    "save": "Hemat 20%",
+    "popular": "Paling Populer",
+    "cta": "Pilih Paket",
+    "items": [
+      {
+        "name": "Starter",
+        "price": "199.000",
+        "priceYearly": "159.000",
+        "period": "/bulan",
+        "description": "Cocok untuk mulai belajar",
+        "features": [
+          "Akses 3 mata pelajaran",
+          "5 sesi tanya jawab/bulan",
+          "Materi pembelajaran dasar",
+          "Grup diskusi siswa"
+        ]
+      },
+      {
+        "name": "Pro",
+        "price": "399.000",
+        "priceYearly": "319.000",
+        "period": "/bulan",
+        "description": "Untuk hasil maksimal",
+        "features": [
+          "Akses semua mata pelajaran",
+          "Unlimited tanya jawab",
+          "Video pembelajaran HD",
+          "1x sesi privat/bulan",
+          "Tryout bulanan",
+          "Laporan kemajuan"
+        ],
+        "popular": true
+      },
+      {
+        "name": "Premium",
+        "price": "699.000",
+        "priceYearly": "559.000",
+        "period": "/bulan",
+        "description": "Pengalaman belajar terlengkap",
+        "features": [
+          "Semua fitur Pro",
+          "4x sesi privat/bulan",
+          "Tentor personal dedicated",
+          "Konsultasi karir & PTN",
+          "Garansi nilai naik",
+          "Prioritas support 24/7"
+        ]
+      }
+    ]
+  },
+  "faq": {
+    "title": "Pertanyaan",
+    "titleHighlight": "Umum",
+    "description": "Temukan jawaban untuk pertanyaan yang sering ditanyakan",
+    "items": [
+      {
+        "question": "Bagaimana cara mendaftar di Tanya Tentor?",
+        "answer": "Pendaftaran sangat mudah! Klik tombol 'Mulai Belajar Sekarang', isi formulir pendaftaran, pilih paket yang sesuai, dan lakukan pembayaran. Akun Anda akan langsung aktif!"
+      },
+      {
+        "question": "Apakah bisa mencoba gratis terlebih dahulu?",
+        "answer": "Ya! Kami menyediakan trial gratis selama 7 hari untuk semua pengguna baru. Kamu bisa mencoba semua fitur tanpa perlu memasukkan data pembayaran."
+      },
+      {
+        "question": "Mata pelajaran apa saja yang tersedia?",
+        "answer": "Kami menyediakan lebih dari 50 mata pelajaran mulai dari SD hingga SMA, termasuk Matematika, Fisika, Kimia, Biologi, Bahasa Inggris, Bahasa Indonesia, dan program khusus UTBK serta Olimpiade."
+      },
+      {
+        "question": "Bagaimana kualifikasi tentor di Tanya Tentor?",
+        "answer": "Semua tentor kami adalah lulusan dari universitas top Indonesia seperti UI, ITB, UGM, dan IPB. Mereka telah melewati proses seleksi ketat dan pelatihan mengajar khusus."
+      },
+      {
+        "question": "Apakah ada garansi uang kembali?",
+        "answer": "Ya! Kami memberikan garansi nilai naik. Jika nilai akademik tidak meningkat setelah 3 bulan berlangganan paket Pro atau Premium, kami akan mengembalikan 100% biaya langganan."
+      },
+      {
+        "question": "Bisa belajar kapan saja?",
+        "answer": "Tentu! Platform kami tersedia 24/7. Kamu bisa belajar kapan saja dan di mana saja. Untuk sesi live dengan tentor, jadwal bisa disesuaikan dengan ketersediaan kamu."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Siap Meraih Prestasi?",
+    "description": "Bergabung dengan ribuan siswa yang telah sukses bersama Tanya Tentor. Mulai perjalanan belajarmu sekarang!",
+    "button": "Daftar Gratis Sekarang",
+    "note": "Gratis 7 hari trial • Tanpa kartu kredit"
+  },
+  "footer": {
+    "description": "Platform bimbingan belajar online terpercaya di Indonesia. Membantu siswa mencapai prestasi akademik terbaik.",
+    "quickLinks": "Tautan Cepat",
+    "support": "Dukungan",
+    "contact": "Kontak",
+    "links": {
+      "about": "Tentang Kami",
+      "careers": "Karir",
+      "blog": "Blog",
+      "press": "Press Kit"
+    },
+    "supportLinks": {
+      "help": "Pusat Bantuan",
+      "terms": "Syarat & Ketentuan",
+      "privacy": "Kebijakan Privasi",
+      "refund": "Kebijakan Refund"
+    },
+    "contactInfo": {
+      "email": "halo@tanyatentor.id",
+      "phone": "+62 812-3456-7890",
+      "address": "Jakarta, Indonesia"
+    },
+    "copyright": "© 2024 Tanya Tentor. Hak cipta dilindungi."
+  }
+}
